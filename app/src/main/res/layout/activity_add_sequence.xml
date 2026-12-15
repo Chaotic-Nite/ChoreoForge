@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F5FA"
+    android:fillViewport="true"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/sequenceFormTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/add_fight_sequence"
+            android:textColor="#302B36"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/organize_a_section_of_your_choreography"
+            android:textColor="#817889"
+            android:textSize="14sp"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="22dp" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#E5E1EA"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/sequence_details"
+                    android:textColor="#73539A"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.08" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/sequence_name"
+                    android:textColor="#302B36"
+                    android:textStyle="bold"
+                    android:textSize="14sp"
+                    android:layout_marginTop="18dp"
+                    android:layout_marginBottom="6dp" />
+
+                <EditText
+                    android:id="@+id/inputSequenceName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/enter_sequence_name"
+                    android:inputType="textCapSentences"
+                    android:maxLines="1"
+                    android:padding="12dp"
+                    android:textColor="#302B36"
+                    android:textColorHint="#A49BAE"
+                    android:backgroundTint="#D5CCDF" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/description"
+                    android:textColor="#302B36"
+                    android:textStyle="bold"
+                    android:textSize="14sp"
+                    android:layout_marginTop="18dp"
+                    android:layout_marginBottom="6dp" />
+
+                <EditText
+                    android:id="@+id/inputSequenceDescription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/describe_sequence"
+                    android:inputType="textCapSentences|textMultiLine"
+                    android:gravity="top"
+                    android:minLines="3"
+                    android:maxLines="6"
+                    android:padding="12dp"
+                    android:textColor="#302B36"
+                    android:textColorHint="#A49BAE"
+                    android:backgroundTint="#D5CCDF" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#E5E1EA"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/count_numbering"
+                    android:textColor="#73539A"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.08" />
+
+                <CheckBox
+                    android:id="@+id/checkboxContinueCount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:buttonTint="#73539A"
+                    android:text="@string/continue_numbering"
+                    android:textColor="#302B36"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:padding="4dp"
+                    android:checked="true" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="36dp"
+                    android:text="@string/continue_description"
+                    android:textColor="#817889"
+                    android:textSize="12sp"
+                    android:lineSpacingExtra="3dp" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Actions -->
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSaveSequence"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="24dp"
+            android:text="@string/save_sequence"
+            android:textAllCaps="false"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:cornerRadius="10dp"
+            app:backgroundTint="#73539A" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCancelSequence"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="8dp"
+            android:text="@string/cancel"
+            android:textAllCaps="false"
+            android:textColor="#73539A"
+            app:cornerRadius="10dp"
+            app:backgroundTint="#EEE9F3"
+            app:strokeColor="#D5CCDF"
+            app:strokeWidth="1dp" />
+
+    </LinearLayout>
+</ScrollView>

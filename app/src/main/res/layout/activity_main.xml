@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/choreo_background"
+    android:paddingStart="20dp"
+    android:paddingEnd="20dp"
+    android:paddingTop="12dp"
+    android:paddingBottom="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="22dp">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="91dp"
+            android:contentDescription="@string/choreo_forge_logo"
+            android:src="@mipmap/ic_banner_foreground" />
+
+<!--        <TextView-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="@string/choreoforge"-->
+<!--            android:textColor="@color/choreo_purple"-->
+<!--            android:textSize="30sp"-->
+<!--            android:textStyle="bold"-->
+<!--            android:letterSpacing="-0.02"-->
+<!--            android:textAlignment="center" />-->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/stage_combat_choreography"
+            android:textColor="@color/choreo_muted"
+            android:textSize="14sp"
+            android:layout_marginTop="3dp"
+            android:textAlignment="center" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/your_scenes"
+            android:textColor="@color/choreo_text"
+            android:textSize="19sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAddScene"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:text="@string/add_scene_plus"
+            android:textSize="13sp"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            app:cornerRadius="12dp"
+            app:backgroundTint="@color/choreo_purple"
+            app:iconTint="@color/white" />
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/sceneRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="12dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnMovementLibrary"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="@string/movement_library"
+        android:textAllCaps="false"
+        android:textSize="14sp"
+        android:textColor="@color/choreo_purple"
+        app:cornerRadius="14dp"
+        app:strokeColor="@color/choreo_lavender_border"
+        app:strokeWidth="1dp"
+        app:backgroundTint="@color/choreo_lavender"
+        app:iconTint="@color/choreo_purple" />
+</LinearLayout>

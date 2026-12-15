@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="iris">#FF5D3FD3</color>
+
+    <color name="choreo_purple">#5B3787</color>
+    <color name="choreo_purple_dark">#412663</color>
+    <color name="choreo_lavender">#EFE8F8</color>
+    <color name="choreo_lavender_border">#CCBBE0</color>
+
+    <color name="choreo_background">#FAF9FC</color>
+    <color name="choreo_card">#FFFFFF</color>
+    <color name="choreo_border">#E5E1EA</color>
+    <color name="choreo_text">#302B36</color>
+    <color name="choreo_muted">#7D7586</color>
+</resources>
