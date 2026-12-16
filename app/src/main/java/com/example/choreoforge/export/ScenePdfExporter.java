@@ -17,8 +17,8 @@ import java.util.List;
 
 public class ScenePdfExporter {
 
-    private static final int PAGE_WIDTH = 842;
-    private static final int PAGE_HEIGHT = 595;
+    private static final int PAGE_WIDTH = 595;
+    private static final int PAGE_HEIGHT = 842;
 
     private static final float MARGIN = 36;
     private static final float BOTTOM_LIMIT = PAGE_HEIGHT - 42;
